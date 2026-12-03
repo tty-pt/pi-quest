@@ -1,3 +1,5 @@
+> **Archived:** `pi-quest` has been retired. Multi-step task tracking and cross-session continuity now use Pi's built-in `todo` workflow paired with **[tty-pt/pi-mm](https://github.com/tty-pt/pi-mm)**.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/tty-pt/pi-quest/main/cover.png" alt="pi-quest cover" width="100%" />
 </p>
